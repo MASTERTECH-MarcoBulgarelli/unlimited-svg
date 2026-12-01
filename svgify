@@ -1,0 +1,5 @@
+#!/bin/bash
+# Radeon 780M (gfx1103) isn't officially supported by ROCm; masquerade as gfx1100.
+export HSA_OVERRIDE_GFX_VERSION=11.0.0
+export HF_HUB_OFFLINE=1
+exec "$(dirname "$(readlink -f "$0")")/.venv/bin/python" "$(dirname "$(readlink -f "$0")")/svgify.py" "$@"

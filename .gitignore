@@ -1,0 +1,4 @@
+.venv/
+model/
+*.raw.txt
+__pycache__/
